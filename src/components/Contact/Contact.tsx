@@ -171,7 +171,7 @@ export function Contact() {
         {/* left column */}
         <motion.div initial="hidden" whileInView="show" viewport={viewportOnce} variants={stagger(0.07)} className="lg:col-span-5">
           <motion.div variants={fadeUp}>
-            <SectionLabel n="06">Contact</SectionLabel>
+            <SectionLabel n="07">Contact</SectionLabel>
           </motion.div>
           <h2 id="contact-title" className="display mt-6 text-[clamp(2.8rem,7vw,6rem)]">
             <RevealWords text="Let’s grow" />{' '}
@@ -229,7 +229,7 @@ export function Contact() {
             {site.socials.instagram && (
               <li>
                 <a href={site.socials.instagram} target="_blank" rel="noopener noreferrer" className="inline-flex items-center gap-2 rounded-full bg-ink px-4 py-2 text-sm font-bold text-paper hover:bg-pink">
-                  <InstagramIcon className="size-4" /> Instagram
+                  <InstagramIcon className="size-4" /> @{site.instagramHandle}
                 </a>
               </li>
             )}

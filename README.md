@@ -15,7 +15,7 @@ npm run assets    # re-generate images from design-source/ (needs Python + Pillo
 | What | Where | Why |
 |---|---|---|
 | Email address | `src/data/site.ts` → `email` | Not in the quotation. Hidden on the live site until set. |
-| Instagram / Facebook URLs | `src/data/site.ts` → `socials` | Not in the quotation. Hidden until set. |
+| Facebook URL | `src/data/site.ts` → `socials.facebook` | Not provided yet. Hidden until set. (Instagram `@social_lift.8` is set.) |
 | WhatsApp number | `src/data/site.ts` → `whatsappNumber` | Assumed to be the quotation's contact number (9672920113) — confirm it's on WhatsApp. |
 | ₹12,000 offer details | `src/data/pricing.ts` → `offer` | **The quotation has no ₹12,000 package and no website service.** The site shows only what the brief states and says reels count, billing period, website scope/domain/hosting and end date are confirmed on a call. Set `period`, `validUntil` and trim `toBeConfirmed` once decided. |
 | Lead email delivery | `.env` → `VITE_WEB3FORMS_KEY` | Free key from web3forms.com. Without it the form validates and hands the enquiry to WhatsApp (never fakes a "sent"). With it, enquiries are emailed and WhatsApp is the fallback on error. |

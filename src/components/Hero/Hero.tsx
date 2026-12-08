@@ -214,9 +214,17 @@ export function Hero() {
               transition={{ ...springPop, delay: 1.25 }}
               className="absolute bottom-[6%] right-[8%]"
             >
-              <Sticker tone="sun" rotate={-5} className="ring-2 ring-ink">
-                Meta Ads
-              </Sticker>
+              <a
+                href={site.socials.instagram ?? '#instagram'}
+                target="_blank"
+                rel="noopener noreferrer"
+                aria-label={`Follow SocialLift on Instagram, @${site.instagramHandle}`}
+                className="pointer-events-auto inline-block transition-transform duration-300 hover:-translate-y-1 hover:rotate-3"
+              >
+                <Sticker tone="sun" rotate={-5} className="ring-2 ring-ink">
+                  @{site.instagramHandle}
+                </Sticker>
+              </a>
             </motion.span>
           </motion.div>
 

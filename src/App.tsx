@@ -8,6 +8,7 @@ import { Process } from './components/Process/Process'
 import { Portfolio } from './components/Portfolio/Portfolio'
 import { Pricing } from './components/Pricing/Pricing'
 import { About } from './components/About/About'
+import { InstaDM } from './components/Instagram/InstaDM'
 import { Contact } from './components/Contact/Contact'
 import { Footer } from './components/Footer/Footer'
 import { useSmoothScroll } from './hooks/useSmoothScroll'
@@ -41,6 +42,7 @@ export default function App() {
         <Portfolio />
         <Pricing />
         <About />
+        <InstaDM />
         <Contact />
       </main>
       <Footer />

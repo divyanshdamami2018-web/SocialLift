@@ -9,7 +9,7 @@ import { whatsappLink, defaultWhatsappText } from '../../utils/whatsapp'
 import { cn } from '../../utils/cn'
 import { LogoLockup } from '../ui/Logo'
 import { Button } from '../ui/Button'
-import { WhatsAppIcon } from '../ui/icons'
+import { WhatsAppIcon, InstagramIcon } from '../ui/icons'
 import { easeOutExpo } from '../../animations/variants'
 
 const ids = navLinks.map((l) => l.id)
@@ -102,6 +102,18 @@ export function Navbar() {
             </ul>
 
             <div className="flex items-center gap-2">
+              {site.socials.instagram && (
+                <a
+                  href={site.socials.instagram}
+                  target="_blank"
+                  rel="noopener noreferrer"
+                  aria-label={`SocialLift on Instagram (@${site.instagramHandle})`}
+                  title={`@${site.instagramHandle}`}
+                  className="hidden size-11 place-items-center rounded-full bg-paper-3 ring-2 ring-ink transition-all duration-300 hover:-rotate-12 hover:bg-pink hover:text-paper sm:grid"
+                >
+                  <InstagramIcon className="size-5" />
+                </a>
+              )}
               <span className="hidden sm:inline-flex">
                 <Button href="#contact" onClick={go('contact')} variant="ink">
                   Let’s Grow Together
@@ -183,6 +195,11 @@ export function Navbar() {
               <Button href={`tel:${site.phoneE164}`} variant="outline" icon={<Phone className="size-[45%]" />}>
                 {site.phoneDisplay}
               </Button>
+              {site.socials.instagram && (
+                <Button href={site.socials.instagram} external variant="blue" icon={<InstagramIcon className="size-[48%]" />}>
+                  @{site.instagramHandle}
+                </Button>
+              )}
             </motion.div>
           </motion.div>
         )}

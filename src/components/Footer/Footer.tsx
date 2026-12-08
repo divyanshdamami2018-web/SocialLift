@@ -73,6 +73,13 @@ export function Footer() {
                   WhatsApp
                 </a>
               </li>
+              {site.socials.instagram && (
+                <li>
+                  <a href={site.socials.instagram} target="_blank" rel="noopener noreferrer" className="underline-offset-4 hover:underline">
+                    @{site.instagramHandle}
+                  </a>
+                </li>
+              )}
               {site.email && (
                 <li>
                   <a href={`mailto:${site.email}`} className="underline-offset-4 hover:underline">

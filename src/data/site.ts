@@ -17,9 +17,12 @@ export const site = {
   /** ⚠️ FILL IN — e.g. 'hello@yourdomain.com' */
   email: null as string | null,
 
-  /** ⚠️ FILL IN — full profile URLs */
+  /** Instagram handle (without @) — provided by the client */
+  instagramHandle: 'social_lift.8',
+
+  /** Full profile URLs. ⚠️ FILL IN facebook. */
   socials: {
-    instagram: null as string | null,
+    instagram: 'https://www.instagram.com/social_lift.8/' as string | null,
     facebook: null as string | null,
   },
 

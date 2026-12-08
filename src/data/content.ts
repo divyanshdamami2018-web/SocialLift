@@ -289,6 +289,20 @@ export const principles = [
   },
 ]
 
+/* ------------------------------------------------------------------ */
+/* Instagram DM section — an illustrative chat, not a real customer    */
+/* ------------------------------------------------------------------ */
+export type DMMessage = { from: 'them' | 'us'; text: string; handle?: boolean; reaction?: string }
+
+export const dmScript: DMMessage[] = [
+  { from: 'them', text: 'bhai, meri brand ko viral bana doge? 🙏' },
+  { from: 'us', text: 'viral ka promise koi honest banda nahi karta 😌' },
+  { from: 'us', text: 'par impossible to ignore? woh hum karte hain.' },
+  { from: 'them', text: 'okkk where do I find you??' },
+  { from: 'us', text: 'follow @social_lift.8 — DMs are open ✌️', handle: true },
+  { from: 'them', text: 'followed. sending the brief rn 🏃‍♂️', reaction: '❤️' },
+]
+
 export const budgetOptions = ['Under ₹15,000', '₹15,000 – ₹18,000', '₹18,000+', 'Per-reel work', 'Not sure yet'] as const
 
 export const serviceOptions = [
